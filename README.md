@@ -189,3 +189,4 @@ which describes in more generic terms the vulnerability.
 Some rules accept configuration flags as well; these flags are
 documented in
 [RULES.md](https://github.com/step-security/securego-gosec/blob/main/RULES.md).
+

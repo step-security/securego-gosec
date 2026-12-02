@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "securego/gosec",
+    "synced_tag": "v2.30.0",
+    "synced_commit": "5eb1d104ef85ff2c905c877eb600e8c1dee33a22",
+    "archived": false
+  }
+}
