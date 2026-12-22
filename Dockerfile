@@ -1,4 +1,4 @@
-FROM ghcr.io/securego/gosec:2.30.0@sha256:7bcf1edbab3e80d8006a28d53e7031a9c9775be8eec30679e4adc1f51d272121
+FROM ghcr.io/securego/gosec:2.31.0@sha256:14a4b22f6c669e131048604e336c0da7340da9af797acf8918e4a54fb7857305
 
 RUN apk add --no-cache jq curl \
     git=2.54.1-r0 \
